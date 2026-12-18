@@ -1,16 +1,16 @@
-# Bateria em CSS
+# CSS battery animation
 
-O desenho usa um gradiente repetido para separar as barras. A animação muda a largura do fundo em seis passos a cada dois segundos. O valor é visual e independe da carga do aparelho.
+A repeating gradient separates the bars. Every two seconds the background expands in six steps, independently of the actual battery level.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
-# Python 3 · Ctrl+C encerra o servidor
+# Python 3 · Press Ctrl+C to stop the server
 python -m http.server 8000 --bind 127.0.0.1 --directory "Battery Charging"
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Abra [a página local](http://127.0.0.1:8000/index.html). Em `index.html`, troque temporariamente `steps(6)` por `linear`. As barras passam a preencher aos poucos. Para mudar a quantidade de segmentos, ajuste também a distância entre as faixas do gradiente. Compare com [a outra versão](http://127.0.0.1:8000/index3.html).
+Open the [local preview](http://127.0.0.1:8000/index.html). In `index.html`, temporarily replace `steps(6)` with `linear`. Watch each bar fill gradually. To change the number of segments, adjust the gradient spacing as well. Compare with [the other version](http://127.0.0.1:8000/index3.html).
